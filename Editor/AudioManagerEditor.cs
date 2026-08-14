@@ -106,7 +106,9 @@ namespace JSAM.JSAMEditor
                         //EditorGUILayout.LabelField($"{item.Value.Library.name} (Users: {item.Value.Users})");
                         if (GUILayout.Button($"{item.Value.Library.name}"))
                         {
-                            AudioLibraryEditor.OnOpenAsset(item.Value.Library.GetInstanceID(), 0);
+#warning fix
+                            AudioLibraryEditor.OnOpenAsset(0, 0);
+                            //AudioLibraryEditor.OnOpenAsset(item.Value.Library.GetEntityId(), 0);
                         }
                     }
                 }

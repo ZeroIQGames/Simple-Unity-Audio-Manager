@@ -87,7 +87,8 @@ namespace JSAM.JSAMEditor
         [OnOpenAsset]
         public static bool OnOpenAsset(int instanceID, int line)
         {
-            string assetPath = AssetDatabase.GetAssetPath(instanceID);
+#warning fix
+            string assetPath = AssetDatabase.GetAssetPath(EntityId.None);
             var newAsset = AssetDatabase.LoadAssetAtPath<AudioLibrary>(assetPath);
             if (newAsset)
             {
