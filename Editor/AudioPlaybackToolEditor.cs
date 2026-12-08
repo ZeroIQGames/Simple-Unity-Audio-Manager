@@ -155,10 +155,9 @@ namespace JSAM.JSAMEditor
         }
 
         [OnOpenAsset]
-        public static bool OnDoubleClickAssets(int instanceID, int line)
+        public static bool OnDoubleClickAssets(EntityId entityId, int line)
         {
-#warning fix API
-            string assetPath = AssetDatabase.GetAssetPath(EntityId.None);
+            string assetPath = AssetDatabase.GetAssetPath(entityId);
             var file = AssetDatabase.LoadAssetAtPath<BaseAudioFileObject>(assetPath);
             if (file)
             {
